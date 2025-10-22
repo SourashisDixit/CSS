@@ -1,0 +1,25 @@
+#div1{
+    height: 100px;
+    width: 100px;
+    background-color: chartreuse;
+    
+}
+
+
+    #div2{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(14, 82, 208);
+ visibility: hidden;
+  
+
+}
+
+
+#div3{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(181, 23, 233);
+
+
+}

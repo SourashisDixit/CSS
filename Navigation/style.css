@@ -1,0 +1,31 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+}
+main{
+    background-color: rgb(146, 146, 214);
+    height: 100vh;
+    width: 100vw;
+}
+nav{
+    height:10vh;
+    width: 100vw;
+    background-color: rgb(151, 43, 56);
+    display: flex;
+    box-shadow: 1px 1px 4px rgba(0, 0, 0 ,0, 245);
+justify-content: space-between;
+align-items:center;
+padding: 0px 30px;
+font-size: larger;
+}
+article{
+    padding: 4px;
+}
+article:hover{
+    background-color: black;
+    color: azure;
+    border-radius: 30%;
+    padding: 10px;
+}

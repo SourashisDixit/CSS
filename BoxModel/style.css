@@ -1,0 +1,31 @@
+
+*{
+    background-color: rgb(165, 165, 249);
+}
+
+
+div{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    color: azure;
+    font-size: larger;
+    font-style:italic;
+    padding: 30px; 
+    margin: 100px;
+  border-radius: 20px;
+  text-align: center;
+  border: 1px solid black;
+  display: flex;
+align-items: center;
+outline-style: groove;
+outline-color: blueviolet;
+outline-width: 10px;
+outline-offset: 5px; 
+color: chocolate;
+
+
+
+
+
+}

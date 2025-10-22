@@ -1,0 +1,32 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="UTF-8"> 
+<meta name="viewport" content="width=device-width, 
+initial-scale=1.0"> 
+<title>UI Element Pseudo Class Selector</title> 
+<style> 
+input:enabled { 
+background-color: red; 
+} 
+input[type = "email"]:disabled{ 
+background-color: grey; 
+} 
+input:checked{ 
+outline: 1px solid red; 
+} 
+</style> 
+</head> 
+<body> 
+<form action=""> 
+<label for="">First Name</label> 
+<input type="text" name="" id=""> <br> <br> 
+<label for="">Email</label> 
+<input type="email" name="" id="" value="abc@g 
+mail.com" disabled="disabled"> <br> <br> 
+<label for="">Gender</label> 
+<input type="checkbox" name="" id="" checked> 
+<label for="">Male</label> 
+</form> 
+</body> 
+</html> 

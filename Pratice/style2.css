@@ -1,0 +1,11 @@
+div{
+    height: 100px;
+width: 100px;
+    background-image: url(./pic.jpg);
+    background-size: cover;
+    color: rgb(16, 16, 16);
+    border-radius: 10px;
+    position: fixed;
+    right: 0px;
+    top:250px
+}

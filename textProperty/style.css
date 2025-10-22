@@ -1,0 +1,20 @@
+p{
+    color:rebeccapurple;  /*color */
+
+     text-shadow:2px 4px 3px rgb(191, 13, 194);
+
+    text-decoration: overline;
+text-decoration: line-through;
+text-decoration: aquamarine; 
+text-decoration:underline #e42ac8;
+
+
+    word-spacing: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: small;
+
+}
+a{
+    text-decoration:none;
+    text-transform: uppercase;
+}

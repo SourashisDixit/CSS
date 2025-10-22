@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #773190;
+      font-family: Arial, sans-serif;
+    }
+    div {
+      border-radius: 20px;
+      padding: 20px;
+      height: fit-content;
+      width: fit-content;
+      background-color: aqua;
+      font-size: medium;
+      border: 3px solid black;
+    }
+
+
+
+    input {
+      padding: 10px;
+      margin-top: 8px;
+      border-radius: 8px;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+      border: 1px solid #e90d98;
+      width: 100%;
+    }
+
+
+    input[type="submit"] {
+      background-color: #e90d98;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+      color: white;
+    }
+    input[type="submit"]:hover {
+      background-color: #c20b7a;
+    }
+
+    
+  </style>
+</head>
+<body>
+    
+  <form action="register.jsp" >
+    <h3>Registration Form :</h3>
+    <div>
+      <label for="username">User Name</label>
+      <input type="text" id="username" name="username" required>
+      <br><br>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" required>
+      <br><br>
+
+      <label for="conpass">Confirm Password</label>
+      <input type="password" id="conpass" name="confirmPassword" required>
+      <br><br>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+      <br><br>
+
+      <input type="submit" value="Register">
+    </div>
+  </form>
+</body>
+</html>

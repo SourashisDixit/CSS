@@ -1,0 +1,25 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    /* background-color: rgb(169, 186, 201); */
+}
+
+#navbar{
+height: 60px;
+background-color: black;
+color: white;
+
+
+}
+button{
+    background-color: blue;
+}
+#nav{
+  color: rgb(131, 80, 12);  
+  font-size: 25px;
+}
+a{
+ margin-right: 200px;
+ text-decoration: none;
+    
+}

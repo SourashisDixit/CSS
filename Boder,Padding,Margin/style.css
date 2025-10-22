@@ -1,0 +1,26 @@
+div{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(181, 181, 198);
+    /* border-width: 2px;
+    border-style:dotted;
+    border-color: brown; */
+    text-align:center;
+    border: 2px solid rgb(237, 137, 7);
+    /* padding-left: 25px;
+padding-right: 25px;
+padding-bottom: 25px;
+padding-top: 25px; */
+padding: 1px 2px 3px 4px;
+margin-bottom: 50px;
+margin-left: 10px;
+
+}
+h1{
+    height: 10opx;
+    width: 200px;
+    background-color: aqua;
+    border-color: chocolate;
+    border-style: double;
+    text-align: center;
+}

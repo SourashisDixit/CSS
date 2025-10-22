@@ -1,0 +1,72 @@
+* {
+    top: 0;
+    margin: 0;
+    padding: 0;
+    font-size: larger;
+    align-content: center;
+    text-align: center;
+}
+
+section {
+    position: relative;
+}
+
+/* Circle 1 */
+#d1 {
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    background-color: rgba(241, 128, 128, 0.537);
+    position: absolute;
+    top: 20vh;
+    left: 25vw;
+    border: 1px solid white;
+}
+
+/* Circle 2 */
+#d2 {
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    background-color: rgba(239, 235, 91, 0.7);
+    position: absolute;
+    top: 28vh;
+    left: 38vw;
+    border: 1px solid white;
+}
+
+/* Circle 3 */
+#d3 {
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    background-color: rgb(223, 52, 52);
+    position: absolute;
+    top: 20vh;
+    left: 51vw;
+    border: 1px solid white;
+}
+
+/* Circle 4 */
+#d4 {
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    background-color: rgba(138, 247, 138, 0.6);
+    position: absolute;
+    top: 40vh;
+    left: 32vw;
+    border: 1px solid white;
+}
+
+/* Circle 5 */
+#d5 {
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    background-color: rgba(38, 38, 114, 0.4);
+    position: absolute;
+    top: 48vh;
+    left: 44vw;
+    border: 1px solid white;
+}

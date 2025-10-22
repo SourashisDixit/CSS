@@ -1,0 +1,43 @@
+
+/* *{
+  margin: 0px;
+  padding: 0px;  
+    
+}  */
+    .navbar{
+ 
+    background-color: rgb(195, 163, 81);
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    
+ 
+
+}
+a{
+    text-decoration: none;
+    color: rgb(248, 240, 240);
+}
+li{
+  list-style-type: none;
+  /* background-color: red; */
+ /* background-color: aqua;  */
+}
+#div1{
+  height: 400px;
+  width: 400px;
+  background-color: rgb(181, 88, 7);
+  display: flex;
+  justify-content: center;
+   align-items: center;
+   border-radius: 40%;
+}
+#div2{
+  height: 100px;
+  width: 100px;
+  background-color: rgb(255, 0, 221);
+  text-align: center;
+  border-radius:50px ;
+
+
+}

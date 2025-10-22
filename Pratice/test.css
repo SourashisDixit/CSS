@@ -1,0 +1,44 @@
+
+*{
+    padding: 0px;
+    margin: 0px;
+    /* background-color: rgb(169, 186, 201); */
+}
+
+#navbar{
+height: 60px;
+background-color: black;
+color: white;
+
+
+}
+button{
+    background-color: blue;
+}
+#nav{
+  color: rgb(131, 80, 12);  
+  font-size: 25px;
+}
+a{
+ margin-right: 200px;
+ text-decoration: none;
+    
+}
+
+
+
+.content1{
+  height: 100px;
+  width: 100px;  
+  border: 2px solid black;
+  display: inline-block;
+}
+footer{
+    height: 80px;
+    background-color: rgb(15, 16, 16);
+    color: rgb(244, 233, 233);
+    text-align: center;
+}
+#container{
+    height: 700px;
+}

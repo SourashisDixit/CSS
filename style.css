@@ -1,0 +1,33 @@
+#parent{
+background-color: aqua;
+height: 200px;
+width: 200px;
+}
+#child{
+    background-color: red;
+    height: 50px;
+    width: 100px;
+
+}
+.one{
+    background-color: bisque;
+    height: 100px;
+    width: 100px;
+    margin-top: 10px;
+}
+.first{
+    color: rgb(25, 28, 231);
+    height: 50px;
+    width: 50px;
+}
+h1{
+    color: rebeccapurple;
+    background-color: aqua;
+}
+*{
+    background-color: rgb(227, 243, 237);
+}
+p,#second{
+    
+    color: blue;
+}
